@@ -20,6 +20,8 @@ The Android SDK must be installed of course. Run the tool called `sdkmanager` an
 export ANDROID_HOME=/change/this/path/to/android-sdk
 ```
 
+Note that release 3.4.0 and later requires Java 8, which requires targeting API level 24 or later. For a possible way to use it with earlier API levels, see https://github.com/zxing/zxing/wiki/Frequently-Asked-Questions#it-doesnt-work-with-java-7--no-interface-method-sortljavautilcomparator or simply use an earlier release.
+
 ## Build
 
 From the root of the project, run `mvn install` to compile, test and assemble all modules. Add `-DskipTests` to skip unit tests. Note that Android-related modules and apps will not be built unless `ANDROID_HOME` is set.
