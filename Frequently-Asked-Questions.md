@@ -85,3 +85,9 @@ No, absolutely not. I have seen reports of user's contacts receiving messages li
 These are not sent by Barcode Scanner. In fact, you can see instances of this message pertaining to many other applications by [searching Google](https://www.google.com/search?q='and+I+think+you+might+like+it.+Check+it+out+from+your+Android+phone').
 
 One [forum post suggests](http://www.incredibleforum.com/forum/new-member-introductions-site-assistance/5365-help-mass-emails-being-sent-my-incredible.html) that these are being send by an HTC app called "App Sharing".
+
+## Developers
+
+### It doesn't work with Java 7 / `No interface method sort(Ljava/util/Comparator;...`
+
+Release 3.3.x works with Java 7. 3.4.0 and onwards require Java 8. For Android, that means that 3.3.x should be used if target API levels before 24. Alternatively, the Android D8 compiler can desugar some of these language constructs for compatibility with earlier API levels: https://developer.android.com/studio/preview/features/?utm_medium=studio-assistant&utm_source=android-studio#j8-desugar
