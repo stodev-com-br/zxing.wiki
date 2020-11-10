@@ -42,7 +42,3 @@ You can reuse code from `IntentIntegrator.java` if you'd like to customize it si
 For more options, like scanning a product barcode, or asking Barcode Scanner to encode and display a barcode for you, see this source file:
 
 https://github.com/zxing/zxing/blob/master/android/src/com/google/zxing/client/android/Intents.java
-
-And here's some source from the test app which shows how to use them:
-
-https://github.com/zxing/zxing/blob/master/androidtest/src/com/google/zxing/client/androidtest/ZXingTestActivity.java
