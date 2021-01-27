@@ -182,7 +182,7 @@ WIFI:T:WPA;S:mynetwork;P:mypass;;
 | I   | `myidentity` | (WPA2-EAP only) Identity
 | PH2 | `MSCHAPV2` | (WPA2-EAP only) Phase 2 method, like `MSCHAPV2`
 
-Order of fields does not matter. Special characters `\`, `;`, `,` and `:` should be escaped with a backslash (`\`) as in MECARD encoding. For example, if an SSID was literally `"foo;bar\baz"` (with double quotes part of the SSID name itself) then it would be encoded like: `WIFI:S:"foo\;bar\\baz";;`
+Order of fields does not matter. Special characters `\`, `;`, `,`, `"` and `:` should be escaped with a backslash (`\`) as in MECARD encoding. For example, if an SSID was literally `"foo;bar\baz"` (with double quotes part of the SSID name itself) then it would be encoded like: `WIFI:S:\"foo\;bar\\baz\";;`
 
 ## Platform-specific
 
