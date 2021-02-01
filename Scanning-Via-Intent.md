@@ -29,6 +29,16 @@ public void onActivityResult(int requestCode, int resultCode, Intent intent) {
 
 There are more methods an options in this class which allow you to customize the request, or perform other actions like sharing text via QR code.
 
+### Package Visibility and Android 11
+
+In Android 11, apps calling via Intent may need the following in their `AndroidManifest.xml`:
+
+```
+<queries>
+  <package android:name="com.google.zxing.client.android" />
+</queries>
+```
+
 ## Via URL
 
 You can also launch the app from a URL in the Browser. Create a hyperlink to http://zxing.appspot.com/scan and Barcode Scanner will offer to launch to handle it. Users can also choose to always have Barcode Scanner open automatically.
@@ -42,7 +52,3 @@ You can reuse code from `IntentIntegrator.java` if you'd like to customize it si
 For more options, like scanning a product barcode, or asking Barcode Scanner to encode and display a barcode for you, see this source file:
 
 https://github.com/zxing/zxing/blob/master/android/src/com/google/zxing/client/android/Intents.java
-
-And here's some source from the test app which shows how to use them:
-
-https://github.com/zxing/zxing/blob/master/androidtest/src/com/google/zxing/client/androidtest/ZXingTestActivity.java
